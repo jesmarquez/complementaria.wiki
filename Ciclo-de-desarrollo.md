@@ -16,12 +16,12 @@ git merge develop
 Para actualizar la instancia en el servidor de producción.
 
 En el directorio de la aplicación y como root:
-1.  git pull origin master
-1.  git push origin master
-1.  php app/console doctrine:schema:update --force
-1.  php app/console cache:clear --env=prod --no-debug
-1.  php app/console assetic:dump --env=prod --no-debug
-1.  chmod -R 777 app/cache/
-1.  chmod -R 777 app/logs/
+1. 1.  git pull origin master
+1. 1.  git push origin master
+1. 1.  php app/console doctrine:schema:update --force
+1. 1.  php app/console cache:clear --env=prod --no-debug
+1. 1.  php app/console assetic:dump --env=prod --no-debug
+1. 1.  chmod -R 777 app/cache/
+1. 1.  chmod -R 777 app/logs/
 
 ...
