@@ -16,11 +16,11 @@ git merge develop
 Para actualizar la instancia en el servidor de producción.
 
 En el directorio de la aplicación y como root:
-git pull origin master
-git push origin master
-php app/console doctrine:schema:update --force
-php app/console cache:clear --env=prod --no-debug
-php app/console assetic:dump --env=prod --no-debug
+* git pull origin master
+* git push origin master
+* php app/console doctrine:schema:update --force
+* php app/console cache:clear --env=prod --no-debug
+* php app/console assetic:dump --env=prod --no-debug
 
 
 ...
