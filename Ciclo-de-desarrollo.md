@@ -2,10 +2,16 @@ El proyecto tienen tres ramas, la master es la versión que se encuentra en el s
 
 Para bajar actualizaciones de la rama de desarrollo ejecutar los siguientes comandos:
 
-git push origin develop
+git pull origin develop
 php app/console doctrine:schema:update --force
 php app/console cache:clear
 
-Para bajar cambios a la rama develop: git pull origin develop
+Para subir cambios a la rama develop: git push origin develop
+
+Para llevar actualizaciones a la rama test en local:
+
+git checkout testing
+git merge develop
+
 
 ...
