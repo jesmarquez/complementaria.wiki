@@ -13,5 +13,10 @@ Para llevar actualizaciones a la rama test en local:
 git checkout testing
 git merge develop
 
+Para actualizar la instancia en el servidor de producción.
+
+En el directorio de la aplicación y como root:
+git pull origin master
+
 
 ...
